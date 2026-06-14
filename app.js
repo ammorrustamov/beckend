@@ -18,11 +18,11 @@ const userRouter = require("./routes/User.route");
 app.use("/user", userRouter);
 // const SearchRoute = require("./routes/Search.route");
 // app.use("/search", SearchRoute);
-const likeRouter = require("./routes/like.route");
+const likeRouter = require("./routes/Like.route");
 app.use("/like", likeRouter);
-const cartRouter = require("./routes/cart.route");
+const cartRouter = require("./routes/Cart.route");
 app.use("/cart", cartRouter);
-const categoryRouter = require("./routes/category.route");
+const categoryRouter = require("./routes/Category.route");
 
 app.use("/category", categoryRouter);
 // const hoursRouter = require("./routes/hours.route");
