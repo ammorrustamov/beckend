@@ -5,7 +5,7 @@ const {
   getUsers,
   getUserById,
   deleteUser,
-} = require("../controllers/user.controller");
+} = require("../controllers/User.controller");
 
 /**
  * @swagger
