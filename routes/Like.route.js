@@ -5,7 +5,7 @@ const {
   getLikes,
   getLikeById,
   deleteLike,
-} = require("../controllers/like.controller");
+} = require("../controllers/Like.controller");
 
 /**
  * @swagger

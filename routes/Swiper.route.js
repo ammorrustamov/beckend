@@ -5,7 +5,7 @@ const {
   getSwipers,
   getSwiperById,
   deleteSwiper,
-} = require("../controllers/swiper.controller");
+} = require("../controllers/Swiper.controller");
 
 /**
  * @swagger

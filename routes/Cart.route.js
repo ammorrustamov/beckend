@@ -5,7 +5,7 @@ const {
   getCarts,
   getCartById,
   deleteCart,
-} = require("../controllers/cart.controller");
+} = require("../controllers/Cart.controller");
 
 /**
  * @swagger

@@ -5,7 +5,7 @@ const {
   getCategories,
   getCategoryById,
   deleteCategory,
-} = require("../controllers/category.controller");
+} = require("../controllers/Category.controller");
 
 /**
  * @swagger
