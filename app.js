@@ -14,7 +14,7 @@ app.use(express.urlencoded({ extended: true, limit: "10mb" }))
 app.use(cors())
 
 // routes
-const userRouter = require("./routes/user.route");
+const userRouter = require("./routes/User.route");
 app.use("/user", userRouter);
 // const SearchRoute = require("./routes/Search.route");
 // app.use("/search", SearchRoute);
