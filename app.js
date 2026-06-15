@@ -41,8 +41,8 @@ setupSwagger(app)
 // server
 const PORT = process.env.PORT || 3000
 
-sequelize.sync().then(() => {
+sequelize.authenticate().then(() => {
   app.listen(PORT, () => {
-    console.log(`Server is running on ${PORT}`)
-  })
-})
+    console.log(`Server is running on ${PORT}`);
+  });
+});
