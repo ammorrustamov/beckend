@@ -28,7 +28,7 @@ app.use("/category", categoryRouter);
 // const hoursRouter = require("./routes/hours.route");
 
 // app.use("/hours", hoursRouter);
-const swiperRouter = require("./routes/swiper.route");
+const swiperRouter = require("./routes/Swiper.route");
 const imgRoutes = require("./routes/img.route");
 
 app.use("/img", imgRoutes);
